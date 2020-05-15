@@ -1,3 +1,3 @@
 Welcome to the ml-pipeline-generator-python wiki!
 
-Workflow
+[Workflow](https://github.com/GoogleCloudPlatform/ml-pipeline-generator-python/wiki/Workflow)
